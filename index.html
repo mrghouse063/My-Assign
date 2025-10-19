@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>Resume Builder</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- 🔝 HEADER / NAVBAR -->
+  <header class="navbar">
+    <div class="com-logo">
+      <img src="Group 155.png" class="com-log"> 
+    </div>
+
+    <!-- ✅ FIXED: corrected nav class -->
+    <nav class="navMenu" id="navMenu">
+      <!-- 📱 MOBILE SIDE MENU -->
+<!-- <div class="side-menu" id="navMenu"> -->
+  <div class="menu-header">
+    <img src="Group 155.png" alt="Company Logo" class="comp-log">
+  <div class="close-icon" id="closeMenu">&times;</div>
+  </div>
+     
+      <ul class="nav-links">
+        <li><a href="#">
+        <img src="mdi_home.png" class="nav-icon">HOME</a></li>
+        <li><a href="#">
+          <img src="mdi_about.png" class="nav-icon">About Us</a></li>
+        <li><a href="#">
+          <img src="Mask group.png" class="nav-icon">Our Services</a></li>
+        <li><a href="#">
+          <img src="Mask group (1).png" class="nav-icon">Pricing</a></li>
+        <li><a href="#">
+          <img src="Mask group (2).png" class="nav-icon">FAQ</a></li>
+      </ul>
+     <a href="#"class="con-but">CONTACT US</a>
+</div>
+    </nav>
+
+    <a href="#" class="btn-quote">Get A Quote</a>
+  <!-- ☰ 3-line menu icon -->
+    <div class="menu-icon" id="menuIcon">&#9776;</div>
+   
+  </header>
+
+  <!-- 🌸 HERO SECTION -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Your Resume<br> <span>Deserves A Yes</span> Let’s Make It Happen</h1><img src="Underline.png" class="img">
+      <p>
+        If your resume isn’t getting responses, it’s time for an upgrade.
+        Get an ATS-optimized resume crafted by an expert to help you land more interviews.
+        Our resume revamps are designed to get your foot in the door and place your name at the top of the shortlist.
+      </p>
+      <div class="hero-buttons">
+        <a href="#" class="btn primary">RESUME PACKAGES</a>
+        <a href="#" class="btn secondary">Contact Us</a>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <img src="Group 12.png" alt="Hero Image" class="main-girl" />
+      <img src="Frame 239.png" alt="Instructor Rating" class="rating-badge" />
+    </div>
+  </section>
+  <!-- 💼 WHAT WE DO SECTION --> 
+   <section class="services"> 
+    <div class="section-header">
+       <a href="#" class="section-tag">What YOU GET</a>
+        <h2> You're Not Just <span>Another Applicant</span><br /> And Your Resume Shouldn't Look Like One </h2> 
+      </div> <div class="services-grid">
+         <div class="service-card">
+         <img src="Group 90.png" alt="Resume Format" /> 
+         <h3>A Resume Format That Gets You Interviews</h3> 
+         <p>Get a professionally written, keyword-optimized resume that lands interviews in minutes.</p> </div> 
+         <div class="service-card"> 
+            <img src="g1.png" alt="Cover Letter" /> 
+            <h3>A Cover Letter Style That Stands Out Strong</h3>
+             <p>Stand out with a cover letter that speaks directly to the role and reflects your unique style.</p> 
+            </div> <div class="service-card"> 
+              <img src="CMS.png" alt="LinkedIn Profile" />
+               <h3>A LinkedIn Profile That Works For You</h3>
+                <p>Make a first great impression with an optimized LinkedIn profile ready for searches.</p> </div>
+                 <div class="service-card"> 
+                  <img src="g1 (1).png" alt="Strategy" /> 
+                  <h3>An Interview Strategy That Builds Confidence</h3>
+                   <p>Receive preparation tips that help you stand out in any interview setting.</p> </div>
+                   </div> 
+                  </section>
+
+  <!-- ✅ JS Toggle Script -->
+  <script>
+    // document.addEventListener("DOMContentLoaded", function() {
+      const menuIcon = document.getElementById("menuIcon");
+      const navMenu = document.getElementById("navMenu");
+      const logo = document.querySelector(".logo")
+      menuIcon.addEventListener("click",() => {
+        navMenu.classList.toggle("active");
+      });
+      closeMenu.addEventListener("click", () => {
+  navMenu.classList.remove("active");
+});
+    // });
+  </script>
+
+</body>
+</html>

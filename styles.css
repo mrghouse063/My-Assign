@@ -1,0 +1,508 @@
+:root{
+  --bg: #fff;
+  --text: #222;
+  --muted: #666;
+  --primary: #ff5577;   /* pink accent */
+  --primary-2: #ffd7df; /* light pink background for hero */
+  --card-bg: #fff;
+  --gap: 1.25rem;
+  --shadow: 0 6px 20px rgba(0,0,0,0.06);
+  --pad: 1rem;
+  --max-width-mobile: 900px;
+}
+
+/* ============ Base Styles ============ */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #fff;
+  color: #333;
+}
+
+/* ============ Header / Navbar ============ */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 80px;
+  background-color: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  position: relative;
+  z-index: 9999;
+}
+.nav-links a{
+  font-size: 18px;
+}
+.menu-icon{
+  display: none;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo span {
+  font-weight: 700;
+  font-size: 20px;
+}
+.menu-header{
+  display: none;
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.btn-quote {
+  background-color: #ff4d6d;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+}
+img .drop-img{
+  display:block;
+}
+
+/* ============ Hero Section ============ */
+.hero {
+  display:flex;
+  position: relative;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px 100px;
+  background: linear-gradient(to right, #FFD6DC 10%, #FFF6F8 100%);
+}
+
+.hero-text {
+  flex: 1.1;
+}
+
+.hero-text h1 {
+  font-size: 64px;
+   line-height: 1.2;
+   font: bold;
+}
+
+.hero-text span {
+  color: #FA1239;
+}
+.img{
+  position: absolute;
+  height: 17px;
+  width: 397px;
+  top: 43%;
+}
+
+.hero-text p {
+  color: #555;
+  font-size: 16px;
+  line-height: 1.7;
+  margin: 20px 0;
+}
+
+.rating-badge {
+  position: absolute; 
+  top: 54%; 
+  left: 23%; 
+  width: 260px;
+}
+
+.hero-buttons .btn {
+  padding: 12px 25px;
+  border-radius: 8px;
+  margin-right: 15px;
+  text-decoration: none;
+}
+
+.btn.primary {
+  background-color:#fff ;
+  color:var(--primary) ;
+  box-shadow: 0 4px 17px rgba(0,0,0,0.4);
+  border-radius: 40px;
+  font-weight: 500;
+  border: 1px solid var(--primary);
+}
+
+.btn.secondary {
+  background-color: rgb(232, 50, 80);
+  color: #ffff;
+  border-radius: 40px;
+  box-shadow: 0 4px 17px rgba(0,0,0,0.4);
+}
+
+.hero-image {
+  flex: 1;
+  position: relative;
+  text-align: right; 
+}
+
+.main-girl {
+  width: 500px;
+  height: 550px;
+  top: 20%;
+}
+
+.fot{
+  background-image: url("Frame\ 567.png");
+  height: 500px;
+  width: 95%;
+  background-size: cover;
+}
+
+/* 💼 WHAT WE DO SECTION */
+.services {
+  text-align: center;
+  padding: 80px 50px;
+  background: #fff;
+}
+
+.section-header {
+  margin-bottom: 50px;
+}
+
+.section-tag {
+  display: inline-block;
+  background-color: #FAD9DF;
+  color: #000;
+  font-weight: 550;
+  padding:8px 20px;
+  padding-top: 8px;
+  border-radius: 5px;
+  border:1px solid #000;
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.15);
+  margin-bottom: 20px;
+}
+
+.section-tag{
+  text-align: center;
+  text-decoration: none;
+  color: #000;
+}
+
+.services h2 {
+  font-size: 44px;
+  font-weight: 600;
+  color: #111;
+  line-height: 1.4;
+}
+
+.services h2 span {
+  color: #e72c4b;
+}
+
+.services-grid {
+  display: flex;
+  gap: 25px;
+}
+
+.service-card {
+  background: #fff;
+  border-radius: 15px;
+  padding: 30px 20px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+  height: 400px;
+  width: 298px;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+}
+
+.service-card img {
+  width: 200px;
+  height: 200px;
+  margin-bottom: 20px;
+}
+
+.service-card h3 {
+  font-size: 17px;
+  font-weight: 600;
+  color: #111;
+  margin-bottom: 10px;
+}
+
+.service-card p {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.6;
+}
+.nav-icon{
+  display: none;
+}
+.con-but{
+  display: none;
+}
+
+/* 📱 MOBILE VIEW */
+@media (max-width: 768px) {
+  .hero{
+    position: relative;
+    z-index: 1;
+    padding: 0%;
+    font-size: 20px;
+    font: normal;
+  }
+  .com-log{
+height: 30px;
+width: 125px;
+  }
+.hero h1{
+  font-size: 34px;
+}
+.hero span{
+  font-size: 34px;
+}
+.img{
+  display: none;
+}
+  .navbar {
+     padding: 15px 30px; 
+     height: 40px;
+  }
+
+  .menu-icon {
+    display: block;
+    cursor: pointer;
+    font-size: 26px;
+    /* z-index: 10000; */
+  }
+.menu-header{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  /* height: 150px;
+  width: 100px; */
+  padding-bottom: 50px;
+
+ 
+}
+.close-icon{
+font-size: 40px;
+color: #FA1239;
+}
+
+
+  .navMenu {
+    display: none;
+    position: absolute;
+    top: 0;
+    left: 30px;
+    
+    width: 92%;
+    background: rgba(255, 230, 235, 1);
+    opacity: 1;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    z-index: 9999;
+    height: 700px; 
+  }
+
+ .nav-icon{
+  display: inline-block;
+  width: 24px;
+  height: 24px;
+ }
+ .navbar .active .menu-icon,
+ .navbar .active .logo{
+  display: none;
+ }
+.nav-links a{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: flex-start;
+  padding-left: 15px;
+  font-size: 22px;
+}
+
+  /* ✅ Added active toggle style */
+  .navMenu.active {
+    display: flex;
+    flex-direction: column;
+    padding: 15px 0;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+    margin-bottom: 30px;
+  }
+
+  .nav-links li {
+    margin: 10px 0;
+  }
+
+  .btn-quote {
+    display: none;
+  }
+/* ---- MENU CARD ---- */
+.mobile-menu {
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  position: fixed;
+  top: 0;
+  left: 0;
+  
+  width: 80%;
+  max-width: 320px;
+  height: 100dvh;
+  padding: 40px 25px;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.15);
+  border-radius: 15px 0 0 15px;
+  z-index: 10000;
+  overflow-y: auto;
+  transform: translateX(0);
+  transition: transform 0.3s ease-in-out;
+}
+div .menu-icon{
+  display: block;
+}
+/* when open */
+.mobile-menu.active {
+  transform: translateX(0);
+}
+
+/* close icon */
+.close-menu {
+  position: absolute;
+  right: 25px;
+  top: 25px;
+  font-size: 28px;
+  color: #e91e63;
+  cursor: pointer;
+}
+
+/* menu links */
+.mobile-menu a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: #333;
+  font-size: 18px;
+  margin: 18px 0;
+  font-weight: 500;
+}
+
+
+/* icon size */
+.mobile-menu a img {
+  width: 24px;
+  height: 24px;
+}
+
+/* active & hover states */
+.mobile-menu a.active,
+.mobile-menu a:hover {
+  color: #e91e63;
+  font-weight: 600;
+  background: #ffe6ef;
+  padding: 10px;
+  border-radius: 10px;
+}
+.con-but{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 48px;
+  width: 282px;
+  background-color: var(--primary);
+  color: #ffff;
+  border-radius: 30px;
+  margin-left: 50px;
+  font-size: 18px;
+  text-decoration: none;
+}
+
+/* contact us button */
+.contact-btn {
+  margin-top: 25px;
+  background: #e91e63;
+  color: #fff;
+  text-align: center;
+  padding: 12px;
+  border-radius: 30px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+/* hamburger icon */
+.hamburger {
+  font-size: 26px;
+  cursor: pointer;
+  color: #333;
+}
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-image {
+    order: 1;
+  }
+
+  .hero-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: center;
+    margin-bottom: 30px;
+  }
+
+  .main-girl{
+    width: 370px;
+    height: 500px;
+  }
+
+  .rating-badge {
+    top: 55%;
+     left: 1%; 
+  }
+
+  .resume-badge {
+    bottom: 15%;
+    right: 15%;
+  }
+
+  .services {
+    padding: 50px 25px;
+  }
+
+  .services-grid {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .service-card {
+    padding: 25px;
+  }
+.service-card p{
+  font-size: 18px;
+}
+  .services h2 {
+    font-size: 20px;
+  }
+
+  .section-tag {
+    font-size: 18px;
+  }
+  .section-tag h2{
+    font-size: 30px;
+  }
+}
